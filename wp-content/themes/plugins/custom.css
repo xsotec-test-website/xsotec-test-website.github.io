@@ -865,7 +865,7 @@ body .wp-site-blocks select {
   letter-spacing: -0.025em;
   color: var(--brand-ink);
   margin: 0 auto 1.4rem !important;
-  max-width: 78rem;
+  /* max-width: 78rem; */
 }
 
 .section-intro {
@@ -1315,6 +1315,10 @@ body .wp-site-blocks select {
 .testimonial-cards .wp-block-column {
   display: flex;
   margin: 0 !important;
+}
+
+.testimonial-cards.testimonial-grid a{
+  text-decoration: none;
 }
 
 .testimonial-cards blockquote {

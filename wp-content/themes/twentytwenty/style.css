@@ -951,7 +951,7 @@ section {
 .section-inner {
   margin-left: auto;
   margin-right: auto;
-  max-width: 120rem;
+  max-width: 130rem;
   width: calc(100% - 4rem);
 }
 
@@ -1879,6 +1879,15 @@ button.close-nav-toggle .toggle-text {
 .modal-menu li.current-menu-item > .ancestor-wrapper > a,
 .modal-menu li.current_page_ancestor > .ancestor-wrapper > a {
   text-decoration: underline;
+}
+
+.menu-options-container{
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-options-header{
+  color: #888
 }
 
 button.sub-menu-toggle {

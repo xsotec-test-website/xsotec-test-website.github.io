@@ -837,115 +837,540 @@ body .wp-site-blocks select {
 }
 /*# sourceURL=core-block-supports-inline-css */
 
-/* Ensure the outer columns wrapper stretches its children */
+/* ==========================================================================
+   Homepage Layout, Typography, Hero, Solutions, Core Benefits & Testimonials
+   ========================================================================== */
 
-.testimonial-cards {
-  align-items: stretch !important;
+/* Preserve zero top padding on homepage post-inner across breakpoints */
+.post-inner.no-padding {
+  padding-top: 0;
 }
 
-/* Make the individual column wrappers flex containers */
-.testimonial-cards .wp-block-column {
+/* Shared Homepage Section Rhythm & Typography ------------------------------ */
+
+.entry-content > .wp-block-columns.alignwide.home-section {
   display: flex;
+  flex-direction: column;
+  padding: 5.5rem 5rem;
+  border-radius: var(--radius-lg);
+  margin-top: 2.5rem !important;
+  margin-bottom: 2.5rem !important;
+  gap: 0;
 }
 
-/* Force the blockquotes to fill the column height */
-.testimonial-cards blockquote {
-  height: 100%;
+.section-heading {
+  font-size: 3.4rem !important;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: var(--brand-ink);
+  margin: 0 auto 1.4rem !important;
+  max-width: 78rem;
+}
+
+.section-intro {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.95rem !important;
+  line-height: 1.6;
+  color: var(--brand-gray);
+  max-width: 76rem;
+  margin: 0 auto 4rem !important;
+  padding: 0;
+}
+
+/* Hero / Main Section ------------------------------------------------------ */
+
+.main-section {
   width: 100%;
+  max-width: 100% !important;
+  padding: 5rem 0 2.5rem;
+}
+
+.hero-title {
+  font-size: 4.4rem !important;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 0 auto 3.5rem !important;
+  padding: 2rem;
+}
+
+.hero-split {
   display: flex;
-  flex-direction: column;
-
-  /* Clean up spacing and visual style */
-  margin: 0 !important;
-  padding: 2.5rem 2rem 2.5rem 3rem !important;
-  border-left: 5px solid #047eb3 !important;
-  background-color: #ffffff;
-  border-radius: 8px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4.8rem;
+  margin: 0 auto;
 }
 
-/* 1. Pin the pullquote circle to the very top */
-.testimonial-cards blockquote::before {
-  margin-top: 0 !important;
-}
-
-/* 2. Push the quote text to the absolute vertical center */
-.testimonial-cards blockquote p {
-  margin-top: auto !important;
-  margin-bottom: auto !important;
-}
-
-/* 3. Anchor the citation to the very bottom */
-.testimonial-cards cite {
-  margin-top: 2rem;
-  margin-bottom: 0 !important;
-  display: block;
-  font-style: normal;
-}
-
-/* module 2 (boxes linking to solutions) */
-
-.solution-box {
-  display: flex;
-  flex-direction: column;
-  padding: 25px 50px;
-  text-align: center;
-  border: 3px solid black;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-  margin: 0px 5px;
-}
-
-.solution-box h5,
-i,
-p {
+.hero-subtitle {
+  flex: 1 1 54%;
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 2.35rem !important;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: left;
   margin: 0 !important;
   padding: 0;
 }
 
-.solution-box h5 {
-  font-size: 3rem;
+.hero-carousel-column {
+  flex: 0 1 42%;
+  max-width: 46rem;
+  width: 100%;
+  margin: 0 !important;
 }
 
-.solution-box i {
-  margin-bottom: 15px !important;
+.hero-carousel {
+  padding: 0;
+}
+
+.hero-carousel-frame {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(0, 0, 0, 0.22);
+  box-shadow: var(--shadow-hover);
+}
+
+.hero-carousel-frame .swiper-slide img {
+  max-width: 100% !important;
+  max-height: 20rem;
+  width: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* Founder Quote Section (Jay Quote) */
+.founder-quote-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100%;
+  margin: 0px !important;
+  padding: 3.6rem 4.2rem;
+  backdrop-filter: blur(6px);
+}
+
+.founder-quote-text {
+  font-style: italic;
+  font-size: 2.05rem !important;
+  line-height: 1.55;
+  margin: 0 auto 1.4rem !important;
+}
+
+.founder-quote-cite {
+  display: block;
+  font-size: 1.55rem !important;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0 auto 1.8rem !important;
+  opacity: 0.9;
+}
+
+.testimonial-avatar {
+  width: 8.4rem !important;
+  height: 8.4rem !important;
+  max-width: 8.4rem !important;
+  object-fit: cover;
+  border-radius: 50% !important;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow-soft);
+  margin: 0 auto;
+}
+
+/* Module 2: Solutions Grid & Cards ----------------------------------------- */
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4rem;
+  width: 100%;
+  align-items: stretch;
+}
+
+.solutions-grid .wp-block-column {
+  display: flex;
+  margin: 0 !important;
+}
+
+.solution-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 3.4rem 2.8rem;
+  text-align: center;
+  border: 1px solid rgba(28, 31, 36, 0.1);
+  border-top-width: 4px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  margin: 0;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.solution-box:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.solution-box--learning {
+  background: linear-gradient(145deg, #fffdf0 0%, #f1f9e8 100%);
+  border-top-color: #7cb342;
+}
+
+.solution-box--workflow {
+  background: linear-gradient(145deg, #eefbf3 0%, #e6faf5 100%);
+  border-top-color: #16a085;
+}
+
+.solution-box--innovation {
+  background: linear-gradient(145deg, #edf7ff 0%, #e6f9fd 100%);
+  border-top-color: var(--brand-blue);
+}
+
+.solution-box .fa-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 6.2rem;
+  height: 6.2rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: var(--brand-ink);
+  font-size: 2.6rem !important;
+  font-style: normal;
+  box-shadow: 0 4px 12px rgba(16, 42, 67, 0.08);
+  margin: 0 0 2rem !important;
+  padding: 0;
+}
+
+.solution-box h5 {
+  font-size: 2.3rem !important;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--brand-ink);
+  margin: 0 0 0.8rem !important;
+  padding: 0;
+}
+
+.solution-box > i:not(.fa-solid) {
+  display: block;
+  font-size: 1.6rem !important;
+  font-style: italic;
+  color: var(--brand-gray);
+  margin: 0 0 1.6rem !important;
+  padding: 0;
+}
+
+.solution-box p {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.65rem !important;
+  line-height: 1.6;
+  color: var(--brand-ink);
+  margin: 0 0 2.4rem !important;
+  padding: 0;
 }
 
 .solution-box a {
-  color: black;
+  display: inline-block;
+  color: var(--brand-blue-dark);
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(4, 126, 179, 0.25);
+  border-radius: 999px;
   text-decoration: none;
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.55rem !important;
   font-weight: 600;
-  /* border: 1px solid blac k; */
-  /* border-radius: 10px; */
   width: fit-content;
-  padding: 0px 15px;
-  margin: 35px auto 0px;
+  padding: 0.9rem 2.2rem;
+  margin: auto auto 0;
   cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
 }
 
-/* core benefit box */
+.solution-box a:hover,
+.solution-box a:focus {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Core Benefits Grid & Cards ----------------------------------------------- */
 
 .core-benefits-container {
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   display: grid;
-  gap: 15px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4rem;
+  width: 100%;
 }
 
 .core-benefit-box {
   display: flex;
   flex-direction: column;
-  padding: 15px 15px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 3rem 2.4rem;
   text-align: center;
-  border: 3px solid black;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-  margin: 0px 5px;
-  gap: 10px;
-  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid rgba(4, 126, 179, 0.14);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  margin: 0;
+  gap: 1.2rem;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 }
 
-.core-benefit-box h5,
-.core-benefit-box p {
-  font-size: 1.5rem !important;
+.core-benefit-box:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(4, 126, 179, 0.35);
+}
+
+.core-benefit-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 5.6rem;
+  height: 5.6rem;
+  border-radius: 50%;
+  background-color: var(--brand-tint);
+  color: var(--brand-blue);
+  font-size: 2.3rem !important;
+  font-style: normal;
+  margin-bottom: 0.6rem;
+}
+
+.core-benefit-box h5 {
+  font-size: 1.65rem !important;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  color: var(--brand-ink);
   margin: 0 !important;
+}
+
+.core-benefit-box p {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.6rem !important;
+  line-height: 1.6;
+  color: var(--brand-gray);
+  margin: 0 !important;
+}
+
+/* Testimonials Grid & Cards ------------------------------------------------ */
+
+.testimonial-cards {
+  align-items: stretch !important;
+}
+
+.testimonial-cards.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4rem;
+  width: 100%;
+}
+
+.testimonial-cards .wp-block-column {
+  display: flex;
+  margin: 0 !important;
+}
+
+.testimonial-cards blockquote {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: 0 !important;
+  padding: 3rem 2.6rem !important;
+  border-left: 4px solid var(--brand-blue) !important;
+  background-color: #ffffff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.testimonial-cards blockquote:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.testimonial-cards blockquote::before {
+  margin-top: 0 !important;
+}
+
+.testimonial-cards .wp-block-pullquote img.testimonial-logo,
+.testimonial-cards blockquote img.testimonial-logo {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  width: auto;
+  max-width: 18rem !important;
+  max-height: 5.4rem;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 2.2rem;
+}
+
+.testimonial-cards blockquote p {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.6rem !important;
+  line-height: 1.65;
+  color: var(--brand-ink);
+  margin-top: 0 !important;
+  margin-bottom: auto !important;
+  padding: 0;
+}
+
+.testimonial-cards blockquote p em {
+  font-size: inherit !important;
+}
+
+.testimonial-cards cite {
+  font-size: 1.5rem !important;
+  font-weight: 700;
+  color: var(--brand-ink);
+  margin-top: 2.2rem;
+  margin-bottom: 0.4rem !important;
+  padding: 0;
+  display: block;
+  font-style: normal;
+}
+
+.testimonial-cards small {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.35rem !important;
+  color: var(--brand-gray);
+  display: block;
+  margin-top: 0;
+}
+
+/* CTA Banner Section ------------------------------------------------------- */
+
+.wp-block-group.alignfull.has-background.cta-banner {
+  background: linear-gradient(90deg, #134f5c 0%, #135f7c 100%);
+  padding: 5.5rem 3.5rem !important;
+  margin: 4rem auto !important;
+}
+
+.cta-banner-heading {
+  font-size: 3.4rem !important;
+  font-weight: 800;
+  margin: 0 auto 1.4rem !important;
+}
+
+.cta-banner-text {
+  font-family: "Inter var", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.95rem !important;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 68rem;
+  margin: 0 auto 2.8rem !important;
+}
+
+.cta-banner .wp-block-button {
+  margin: 0;
+}
+
+.wp-block-group.alignfull.has-background.cta-banner .cta-button {
+  background-color: #c54b4b !important;
+  color: #ffffff !important;
+  font-size: 1.7rem !important;
+  font-weight: 700;
+  padding: 1.4rem 3.4rem !important;
+  border-radius: 999px !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.wp-block-group.alignfull.has-background.cta-banner .cta-button:hover,
+.wp-block-group.alignfull.has-background.cta-banner .cta-button:focus {
+  background-color: #a83c3c !important;
+  color: #ffffff !important;
+  text-decoration: none;
+}
+
+/* Responsive Adjustments --------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .hero-split {
+    gap: 3rem;
+  }
+
+  .hero-title {
+    font-size: 3.6rem !important;
+  }
+
+  .hero-subtitle {
+    font-size: 2rem !important;
+  }
+
+  .solutions-grid,
+  .core-benefits-container,
+  .testimonial-cards.testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .hero-split {
+    flex-direction: column;
+    gap: 2.8rem;
+  }
+
+  .hero-subtitle {
+    text-align: center;
+    max-width: 62rem;
+  }
+
+  .hero-carousel-column {
+    max-width: 48rem;
+  }
+
+  .founder-quote-section {
+    padding: 2.8rem 2.4rem;
+    margin-top: 3.5rem !important;
+  }
+
+  .entry-content > .wp-block-columns.alignwide.home-section {
+    padding: 4rem 2.4rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-title {
+    font-size: 3rem !important;
+    margin-bottom: 2.4rem !important;
+  }
+
+  .hero-subtitle {
+    font-size: 1.85rem !important;
+  }
+
+  .section-heading,
+  .cta-banner-heading {
+    font-size: 2.7rem !important;
+  }
+
+  .section-intro,
+  .cta-banner-text {
+    font-size: 1.75rem !important;
+    margin-bottom: 2.8rem !important;
+  }
+
+  .solutions-grid,
+  .core-benefits-container,
+  .testimonial-cards.testimonial-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* case studies main page */

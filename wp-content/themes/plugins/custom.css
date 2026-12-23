@@ -881,11 +881,9 @@ body .wp-site-blocks select {
 /* Hero / Main Section ------------------------------------------------------ */
 
 .main-section {
-  width: 100%;
   color: white;
-  min-width: 100% !important;
   padding: 5rem 0 2.5rem;
-  background-color: rgba(20, 50, 50);
+  background: linear-gradient(90deg, #134f5c 0%, #135f7c 100%);
 }
 
 .hero-title {
@@ -1030,6 +1028,7 @@ body .wp-site-blocks select {
 .founder-quote-cite {
   display: block;
   font-size: 1.55rem !important;
+  color: #ccc;
   font-weight: 600;
   letter-spacing: 0.02em;
   margin: 0 auto 1.8rem !important;

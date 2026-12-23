@@ -1013,14 +1013,14 @@ body .wp-site-blocks select {
   flex-direction: column;
   align-items: center;
   min-width: 100%;
-  margin: 0px !important;
+  margin: 10px !important;
   padding: 3.6rem 4.2rem;
   backdrop-filter: blur(6px);
 }
 
 .founder-quote-text {
   font-style: italic;
-  font-size: 2.05rem !important;
+  font-size: 2.35rem !important;
   line-height: 1.55;
   margin: 0 auto 1.4rem !important;
 }

@@ -112,7 +112,7 @@ blockquote::after {
 /* -------------------------------------------------------------------------- */
 
 html {
-  font-size: 62.5%; /* 1rem = 10px */
+  font-size: 45.5%; /* 1rem = 10px */
   scroll-behavior: smooth;
 }
 
@@ -2739,6 +2739,8 @@ h2.entry-title {
   --brand-tint: #f4f8fb;
   --radius-lg: 18px;
   --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-xsm: 4px;
   --shadow-soft: 0 10px 30px rgba(16, 42, 67, 0.08);
   --shadow-hover: 0 16px 40px rgba(16, 42, 67, 0.14);
 }

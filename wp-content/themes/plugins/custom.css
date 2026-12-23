@@ -882,8 +882,10 @@ body .wp-site-blocks select {
 
 .main-section {
   width: 100%;
-  max-width: 100% !important;
+  color: white;
+  min-width: 100% !important;
   padding: 5rem 0 2.5rem;
+  background-color: rgba(20, 50, 50);
 }
 
 .hero-title {
@@ -917,9 +919,74 @@ body .wp-site-blocks select {
 
 .hero-carousel-column {
   flex: 0 1 42%;
-  max-width: 46rem;
   width: 100%;
   margin: 0 !important;
+}
+
+.hero-carousel-column {
+  flex: 0 0 56%;
+  max-width: 45%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.hero-carousel-column .wp-block-coblocks-gallery-carousel {
+  width: 100%;
+}
+
+.hero-carousel-column .coblocks-gallery-carousel-swiper-container {
+  width: 100% !important;
+}
+
+.hero-carousel-column .has-carousel {
+  height: 250px !important;
+}
+
+/* Make every slide fill the full height of the carousel, and scale each
+   image down to fit inside it completely (object-fit: contain) instead
+   of being cropped or stretched. Portrait and landscape screenshots will
+   both be fully visible, letterboxed on the narrow axis as needed. */
+.hero-carousel-column .swiper-wrapper,
+.hero-carousel-column .swiper-slide {
+  height: 100%;
+}
+
+.hero-carousel-column .coblocks-gallery--item,
+.hero-carousel-column .coblocks-gallery--figure {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-carousel-column .coblocks-gallery--figure img {
+  height: 100% !important;
+  width: 100% !important;
+  object-fit: scale-down !important;
+}
+
+/* Stack vertically on smaller screens instead of squeezing side-by-side */
+@media screen and (max-width: 900px) {
+  .hero-columns.wp-block-columns {
+    flex-direction: column;
+    padding: 40px 5% !important;
+  }
+
+  .hero-text-column,
+  .hero-carousel-column {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .hero-carousel-column .has-carousel {
+    height: 280px !important;
+  }
+}
+
+.hero-carousel-column .has-carousel {
+  height: 250px !important;
 }
 
 .hero-carousel {
@@ -935,8 +1002,8 @@ body .wp-site-blocks select {
 
 .hero-carousel-frame .swiper-slide img {
   max-width: 100% !important;
-  max-height: 20rem;
   width: auto;
+  max-height: 30rem;
   margin: 0 auto;
   object-fit: contain;
   border-radius: 10px;
@@ -993,6 +1060,7 @@ body .wp-site-blocks select {
 .solutions-grid .wp-block-column {
   display: flex;
   margin: 0 !important;
+  justify-content: stretch;
 }
 
 .solution-box {
@@ -1004,9 +1072,10 @@ body .wp-site-blocks select {
   text-align: center;
   border: 1px solid rgba(28, 31, 36, 0.1);
   border-top-width: 4px;
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-sm);
   box-shadow: var(--shadow-soft);
   margin: 0;
+  height: 100%;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
@@ -1017,17 +1086,32 @@ body .wp-site-blocks select {
 }
 
 .solution-box--learning {
-  background: linear-gradient(145deg, #fffdf0 0%, #f1f9e8 100%);
-  border-top-color: #7cb342;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 0, 0.25),
+    rgba(128, 255, 0, 0.25)
+  );
+
+  border-top-color: #9cd312;
 }
 
 .solution-box--workflow {
-  background: linear-gradient(145deg, #eefbf3 0%, #e6faf5 100%);
+  background: linear-gradient(
+    225deg,
+    rgba(0, 255, 0, 0.25),
+    rgba(0, 255, 128, 0.25)
+  );
+
   border-top-color: #16a085;
 }
 
 .solution-box--innovation {
-  background: linear-gradient(145deg, #edf7ff 0%, #e6f9fd 100%);
+  background: linear-gradient(
+    45deg,
+    rgba(0, 128, 255, 0.25),
+    rgba(0, 255, 255, 0.25)
+  );
+
   border-top-color: var(--brand-blue);
 }
 
@@ -1120,7 +1204,7 @@ body .wp-site-blocks select {
   text-align: center;
   background-color: #ffffff;
   border: 1px solid rgba(4, 126, 179, 0.14);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   box-shadow: var(--shadow-soft);
   margin: 0;
   gap: 1.2rem;
@@ -1146,6 +1230,7 @@ body .wp-site-blocks select {
   color: var(--brand-blue);
   font-size: 2.3rem !important;
   font-style: normal;
+  box-shadow: var(--shadow-soft);
   margin-bottom: 0.6rem;
 }
 
@@ -1164,6 +1249,54 @@ body .wp-site-blocks select {
   line-height: 1.6;
   color: var(--brand-gray);
   margin: 0 !important;
+}
+
+.core-benefit-box--rapid {
+  background: linear-gradient(
+    45deg,
+    rgba(0, 150, 150, 0.05),
+    rgba(0, 150, 75, 0.05)
+  );
+}
+
+.core-benefit-box--customize {
+  background: linear-gradient(
+    45deg,
+    rgba(150, 0, 150, 0.05),
+    rgba(150, 0, 75, 0.05)
+  );
+}
+
+.core-benefit-box--data {
+  background: linear-gradient(
+    45deg,
+    rgba(150, 0, 0, 0.05),
+    rgba(75, 0, 0, 0.05)
+  );
+}
+
+.core-benefit-box--built {
+  background: linear-gradient(
+    45deg,
+    rgba(0, 150, 0, 0.05),
+    rgba(75, 150, 0, 0.05)
+  );
+}
+
+.core-benefit-box--student {
+  background: linear-gradient(
+    45deg,
+    rgba(75, 0, 75, 0.05),
+    rgba(150, 150, 0, 0.05)
+  );
+}
+
+.core-benefit-box--afford {
+  background: linear-gradient(
+    45deg,
+    rgba(75, 75, 75, 0.05),
+    rgba(150, 150, 75, 0.05)
+  );
 }
 
 /* Testimonials Grid & Cards ------------------------------------------------ */

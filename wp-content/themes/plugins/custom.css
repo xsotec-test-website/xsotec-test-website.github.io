@@ -1294,8 +1294,8 @@ body .wp-site-blocks select {
 .core-benefit-box--afford {
   background: linear-gradient(
     45deg,
-    rgba(75, 75, 75, 0.05),
-    rgba(150, 150, 75, 0.05)
+    rgba(0, 75, 75, 0.05),
+    rgba(0, 150, 75, 0.05)
   );
 }
 

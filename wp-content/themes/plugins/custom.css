@@ -883,6 +883,71 @@ body .wp-site-blocks select {
   font-style: normal;
 }
 
+/* module 2 (boxes linking to solutions) */
+
+.solution-box {
+  display: flex;
+  flex-direction: column;
+  padding: 25px 50px;
+  text-align: center;
+  border: 3px solid black;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  margin: 0px 5px;
+}
+
+.solution-box h5,
+i,
+p {
+  margin: 0 !important;
+  padding: 0;
+}
+
+.solution-box h5 {
+  font-size: 3rem;
+}
+
+.solution-box i {
+  margin-bottom: 15px !important;
+}
+
+.solution-box a {
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+  /* border: 1px solid blac k; */
+  /* border-radius: 10px; */
+  width: fit-content;
+  padding: 0px 15px;
+  margin: 35px auto 0px;
+  cursor: pointer;
+}
+
+/* core benefit box */
+
+.core-benefits-container {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  display: grid;
+  gap: 15px;
+}
+
+.core-benefit-box {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 15px;
+  text-align: center;
+  border: 3px solid black;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  margin: 0px 5px;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.core-benefit-box h5,
+.core-benefit-box p {
+  font-size: 1.5rem !important;
+  margin: 0 !important;
+}
+
 /* case studies main page */
 
 /* ---- Grid ---- */

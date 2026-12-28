@@ -981,6 +981,10 @@ body .wp-site-blocks select {
   .hero-carousel-column .has-carousel {
     height: 280px !important;
   }
+
+  .schedule-meeting-button{
+    font-size: 8px !important;
+  }
 }
 
 .hero-carousel-column .has-carousel {

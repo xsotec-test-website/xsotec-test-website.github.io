@@ -1316,7 +1316,7 @@ body .wp-site-blocks select {
   margin: 0 !important;
 }
 
-.testimonial-cards.testimonial-grid a{
+.testimonial-cards.testimonial-grid a {
   text-decoration: none;
 }
 
@@ -1417,13 +1417,13 @@ body .wp-site-blocks select {
   margin: 0;
 }
 
-.cta-banner--small{
+.cta-banner--small {
   width: 33%;
   text-decoration: none;
   padding: 0rem !important;
 }
 
-.cta-banner--small h4{ 
+.cta-banner--small h4 {
   margin: 0 !important;
 }
 
@@ -2080,7 +2080,7 @@ select {
 }
 
 /* CUSTOM LEARNING SYSTEMS */
-.hero-module-cls{
+.hero-module-cls {
   display: flex;
   flex-direction: row;
   gap: 10px;
@@ -2088,11 +2088,46 @@ select {
   width: 100%;
 }
 
-.hero-module-cls > div{
+.hero-module-cls > div {
   flex: 0 0 50%;
 }
 
-.cls-img-content{
+.cls-img-content {
   padding-bottom: 15px;
   border-bottom: 1px solid black;
+}
+
+/* CALL TO ACTION FLOATING BUTTON */
+
+.schedule-meeting-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1000;
+
+  max-width: fit-content !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  cursor: pointer;
+  background: linear-gradient(90deg, blue, blue);
+  border: 1px solid black;
+  text-align: center;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-lg);
+  box-shadow:
+    0 10px 25px -5px rgba(37, 99, 235, 0.4),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+
+  transition:
+    all 0.2s ease,
+}
+
+.schedule-meeting-button:hover{
+  scale:calc(1.05)
 }

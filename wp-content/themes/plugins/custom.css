@@ -381,7 +381,7 @@ body .wp-site-blocks select {
     #f9c40eaa); /* this color needs to match the first */
   background-size: 600vw 100%;
   animation: gradientWave 60s linear infinite;
-  background-color: gray
+  background-color: darkgray
 }
 
 @keyframes gradientWave {
@@ -540,7 +540,7 @@ body .wp-site-blocks select {
 .founder-quote-cite {
   display: block;
   font-size: 1.55rem !important;
-  color: #ccc;
+  color: #eee;
   font-weight: 600;
   letter-spacing: 0.02em;
   margin: 0 auto 1.8rem !important;

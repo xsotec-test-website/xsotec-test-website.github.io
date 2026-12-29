@@ -5975,7 +5975,6 @@ a.to-the-top > * {
   }
 
   .footer-menu {
-    font-size: 2.4rem;
     margin: -0.8rem 0 0 -1.6rem;
   }
 
@@ -6982,7 +6981,7 @@ a.to-the-top > * {
   .customize-partial-edit-shortcuts-shown
     .footer-nav-widgets-wrapper
     .footer-inner.section-inner {
-    width: calc(100% - 8rem);
+    width: calc(100% - 4rem);
   }
 
   img {

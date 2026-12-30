@@ -375,18 +375,24 @@ body .wp-site-blocks select {
   padding: 5rem 0 2.5rem;
 
   background: linear-gradient(90deg,
-    #f9c40eaa,
-    #21ad4aaa,
-    #009ee2aa,
-    #f9c40eaa); /* this color needs to match the first */
+      #f9c40eaa,
+      #21ad4aaa,
+      #009ee2aa,
+      #f9c40eaa);
+  /* this color needs to match the first */
   background-size: 600vw 100%;
   animation: gradientWave 60s linear infinite;
   background-color: #eee;
 }
 
 @keyframes gradientWave {
-  from { background-position: 600vw 0; }
-  to   { background-position: 0vw 0; }
+  from {
+    background-position: 600vw 0;
+  }
+
+  to {
+    background-position: 0vw 0;
+  }
 }
 
 .sub-main-section {
@@ -417,7 +423,7 @@ body .wp-site-blocks select {
   margin: 0 auto;
 }
 
-.hero-split--main{
+.hero-split--main {
   font-size: 2.25rem;
   font-weight: 600;
   color: black;
@@ -1448,32 +1454,111 @@ select {
   resize: none;
 }
 
-/* 
-.interest-form select{
-  padding: 15px;
-  field-sizing: content;
-  scrollbar-width: none;
+/* Two columns: steps on the left, form card on the right */
+.interest-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  min-width: 75%
 }
 
-.interest-form select::-webkit-scrollbar{
+.interest-layout>.interest-steps,
+.interest-layout>.interest-form {
+  min-width: 0;
+  margin: 0;
+}
+
+.interest-layout>.interest-steps {
+  flex: 2;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #999999;
+}
+
+.interest-layout>.interest-form {
+  flex: 3;
+  padding: 3rem 4rem;
+  background-color: #eeeeee;
+  border: 1px solid #999999;
+  border-radius: 50px;
+}
+
+.interest-layout h2 {
+  margin: 0 0 2rem;
+  font-size: 3.2rem;
+}
+
+.interest-layout>.interest-form h2 {
+  text-align: center;
+}
+
+/* Numbered steps */
+.interest-step h3 {
+  display: flex;
+  gap: 1.2rem;
+  margin: 0 0 0.8rem;
+  font-size: 2.1rem;
+}
+
+.interest-step h3 span {
+  width: 1.2rem;
+  flex-shrink: 0;
+}
+
+.interest-step p {
+  margin: 0 0 2rem 0.6rem;
+  padding-left: 1.8rem;
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+/* Connector line beside every step but the last */
+.interest-step:not(:last-child) p {
+  border-left: 1px solid #999999;
+}
+
+/* Form details (previously inline styles) */
+.form-honeypot {
   display: none;
 }
 
-.interest-form select option{
-  padding: 5px;
-  transition: 0.15s all;
-  cursor: pointer;
+.interest-form .cf-turnstile {
+  margin: auto;
 }
 
-.interest-form select option:hover{
-  background-color: #ccc;
+.privacy-note {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 3rem;
 }
 
-.interest-form select option:checked{
-  background-color: #0060ff;
-  color: #fff;
-  margin: 2.5px 0px;
-} */
+.privacy-note i {
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+.privacy-note p {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.interest-thanks {
+  margin-top: 5%;
+  text-align: center;
+}
+
+@media (max-width: 781px) {
+  .interest-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .interest-layout>.interest-form {
+    padding: 2.4rem;
+    border-radius: 30px;
+  }
+}
 
 /* Custom Multiselect with Checkboxes */
 .custom-multiselect {

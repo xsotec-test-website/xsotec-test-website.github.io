@@ -659,35 +659,31 @@
           </p>
           <hr />
 
-          <div style="display: flex; flex-direction: row;">
-            <div>
+          <div class="interest-layout">
+            <div class="interest-steps">
               <h2>What Happens Next</h2>
 
-              <div>
-                <div>
-                  <p>1 Tell Us About Your School</p>
-                  <p>Share a little about your school, your challenges and what you’d like to achieve. It’s okay if you
-                    don’t have all the answers yet!</p>
-                </div>
-                <div>
-                  <p>2 Let's Have a Conversation</p>
-                  <p>A member of our team will reach out within 48 hours to schedule a complimentary introduction
-                    conversation. We’ll explore your needs, share relevant examples of our work and discuss what’s
-                    possible!
-                  </p>
-                </div>
-                <div>
-                  <p>3 Explore a Partnership</p>
-                  <p>If there’s an opportunity to work together, we’ll develop a proposed scope of work and quote for
-                    your consideration, with no obligation to move forward.
-                  </p>
-                </div>
+              <div class="interest-step">
+                <h3><span>1</span>Tell Us About Your School</h3>
+                <p>Share a little about your school, your challenges and what you’d like to achieve. It’s okay if you
+                  don’t have all the answers yet!</p>
+              </div>
+              <div class="interest-step">
+                <h3><span>2</span>Let's Have a Conversation</h3>
+                <p>A member of our team will reach out within 48 hours to schedule a complimentary introduction
+                  conversation. We’ll explore your needs, share relevant examples of our work and discuss what’s
+                  possible!</p>
+              </div>
+              <div class="interest-step">
+                <h3><span>3</span>Explore a Partnership</h3>
+                <p>If there’s an opportunity to work together, we’ll develop a proposed scope of work and quote for your
+                  consideration, with no obligation to move forward.</p>
               </div>
             </div>
 
             <form class="interest-form" id="interest-form">
               <h2>We’d Love to Hear From You!</h2>
-              <div style="display: none" aria-hidden="true">
+              <div class="form-honeypot" aria-hidden="true">
                 <label for="website_url">Leave this field blank if you are human</label>
                 <input type="text" name="website_url" id="website_url" tabindex="-1" autocomplete="off" />
               </div>
@@ -763,24 +759,19 @@
               <label class="">Is there any other information you'd like to share?</label>
               <textarea name="optionalComments" placeholder=""></textarea>
 
-              <div class="cf-turnstile" data-sitekey="0x4AAAAAAEfpCp6WEC6LF8BV"
-                style="margin-bottom: 15px; margin: auto">
-              </div>
+              <div class="cf-turnstile" data-sitekey="0x4AAAAAAEfpCp6WEC6LF8BV"></div>
 
               <button type="submit">Submit</button>
 
-              <p style="font-size: 0.75em; font-style: italic">
-                Please note that we do not sell or share ANY of your data to others. Additionally,
-                please keep in mind that, as a company based in the U.S., we expect our
-                conversations to be held in English.
-              </p>
+              <div class="privacy-note">
+                <i class="fa-solid fa-lock" style="border-radius: 100%" aria-hidden="true"></i>
+                <p>Please note that we do not sell or share ANY of your data to others. Additionally, please keep in
+                  mind that, as a company based in the U.S., we expect our conversations to be held in English.</p>
+              </div>
             </form>
-
           </div>
 
-
-
-          <p style="margin-top: 5%; text-align: center">
+          <p class="interest-thanks">
             Thank you :) We are excited to work with you soon!
           </p>
 

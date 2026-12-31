@@ -1492,8 +1492,8 @@ select {
 }
 
 .interest-layout h2 {
-  margin: 0 0 2rem;
-  font-size: 3.2rem;
+  margin: 0 0 4rem;
+  font-size: 4rem;
 }
 
 .interest-layout>.interest-form h2 {
@@ -1505,18 +1505,18 @@ select {
   display: flex;
   gap: 1.2rem;
   margin: 0 0 0.8rem;
-  font-size: 2.1rem;
+  font-size: 3.2rem;
 }
 
 .interest-step h3 span {
-  width: 1.2rem;
+  width: 2.2rem;
   flex-shrink: 0;
 }
 
 .interest-step p {
   margin: 0 0 2rem 0.6rem;
   padding-left: 1.8rem;
-  font-size: 1.6rem;
+  font-size: 3rem;
   line-height: 1.5;
 }
 
